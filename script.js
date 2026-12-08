@@ -10,7 +10,7 @@ const submitBtn = document.getElementById("submitBtn");
 
 const DOCUMENTS_BY_UNIT = {
   "BSIT": [
-    "03-B.1. (OMSU-Form-IME-08)",
+    "03-B.1. OMSU-Form-IME-08",
     "03.B.2. OMSU-Form-IQA-14-A",
     "03.B.3. OMSU-Form-PAD-30",
     "03.B.4. OMSU-Form-VPA-26",
@@ -62,7 +62,7 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.48. Organizational Chart of the School/Program",
     "03.B.49. Bulletin Board with posted updates and announcements",
     "03.B.50. ( Communication/Memo, Minutes, Attendance Records, Pictures)",
-    "03.B.51. (Communication/Memo/Invitaion, Program, Attendance Records, Pictures)",
+    "03.B.51. (Communication/Memo/Invitation, Program, Attendance Records, Pictures)",
     "03.B.52. Office Communications/Memos of the School/Program on the implementation of academic undertakings",
     "03.B.53. Office Memo of the School/Program Chair for the submission of syllabus",
     "03.B.54. Document showing that the results of performance rating are received by the faculty concerned",
@@ -70,7 +70,7 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.56. Request for purchase of equipment and other learning resources of the School/Program",
     "03.B.57. Inventory of ICT equipment in the offices of the School/Program",
     "03.B.58. Picture of outputs of office using ICT",
-    "03.B.59. Evidence of internal and external communication using ICT in management ",
+    "03.B.59. Evidence of internal and external communication using ICT in management",
     "03.B.60. (OMSU-REC-COL-06-A)",
     "03.B.61. Laboratory Schedules of the School/Program",
     "03.B.62. Laboratory Manual/procedures (general or specified to courses) of the School/Program",
@@ -85,7 +85,7 @@ const DOCUMENTS_BY_UNIT = {
 
   ],
   "BEED": [
-    "03-B.1. (OMSU-Form-IME-08)",
+    "03-B.1. OMSU-Form-IME-08",
     "03.B.2. OMSU-Form-IQA-14-A",
     "03.B.3. OMSU-Form-PAD-30",
     "03.B.4. OMSU-Form-VPA-26",
@@ -137,7 +137,7 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.48. Organizational Chart of the School/Program",
     "03.B.49. Bulletin Board with posted updates and announcements",
     "03.B.50. ( Communication/Memo, Minutes, Attendance Records, Pictures)",
-    "03.B.51. (Communication/Memo/Invitaion, Program, Attendance Records, Pictures)",
+    "03.B.51. (Communication/Memo/Invitation, Program, Attendance Records, Pictures)",
     "03.B.52. Office Communications/Memos of the School/Program on the implementation of academic undertakings",
     "03.B.53. Office Memo of the School/Program Chair for the submission of syllabus",
     "03.B.54. Document showing that the results of performance rating are received by the faculty concerned",
@@ -211,7 +211,7 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.48. Organizational Chart of the School/Program",
     "03.B.49. Bulletin Board with posted updates and announcements",
     "03.B.50. ( Communication/Memo, Minutes, Attendance Records, Pictures)",
-    "03.B.51. (Communication/Memo/Invitaion, Program, Attendance Records, Pictures)",
+    "03.B.51. (Communication/Memo/Invitation, Program, Attendance Records, Pictures)",
     "03.B.52. Office Communications/Memos of the School/Program on the implementation of academic undertakings",
     "03.B.53. Office Memo of the School/Program Chair for the submission of syllabus",
     "03.B.54. Document showing that the results of performance rating are received by the faculty concerned",
@@ -232,7 +232,41 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.69. Documentation of the Review of the Goals, and Objectives of the School/Program",
     "03.B.70. Research/Study on the awareness and acceptability of the stakeholders on the VMGO of the institution"
   ],
-  "CDDI": [],
+  "CDDI": [
+    "03.A.1. (OMSU-FORM-IME-04)",
+    "03.A.2. (OMSU-FORM-IME-04)",
+    "03.A.3. (OMSU-FORM-IQA-14)",
+    "03.A.4. (OMSU-FORM-PAD-30)",
+    "03.A.5. Timeline/Calendar of Activities of the Collage/School",
+    "03.A.6. Organization Chart of the Collage/School",
+    "03.A.7. Bulletin Boards with posted updates and announcements",
+    "03.A.8. Communication/Memo, Program, Special order if any, Attendance Record, Pictures, Evaluation Report",
+    "03.A.9. Communication/ Memo, Minutes, Attendance Record, Pictures ",
+    "03.A.10. Communication/ Memo/ Invitation, Program, Attendance Record, Pictures",
+    "03.A.11. Communications/Memos of the College/School on the implementatinon of academic undertakings",
+    "03.A.12. (OMSU- FORM- PAD-32)",
+    "03.A.13. (OMSU-FORM- VPA-24)",
+    "03.A.14. (OMSU-FORM-VPA-25)",
+    "03.A.15. Record of the submission of required reports",
+    "03.A.16. Document showing that the results of performance rating are received by the faculty concerned",
+    "03.A.17. Evidence of membership of the Collage/ School in networks and Associations",
+    "03.A.18. Request for purchase of of equipment and other learning resources of the Collage/School",
+    "03.A.19. Inventory of ICT equipment in the office of the Collage/School",
+    "03.A.20. Pictures of output of offices using ICT",
+    "03.A.21. Evidence of internal and External communication using ICT in management",
+    "03.A.22. OMSU-REC-COL-06-B",
+    "03.A.23. Laboratory Schedule of the Collage/ School",
+    "03.A.24. Laboratory/Manual/Procedures (general or specified to courses) of the College/School",
+    "03.A.25. Pictures of the Collage/School laboratory with posted rules and guidelines",
+    "03.A.26. OMSU-REC-COL-07",
+    "03.A.27. OMSU-FORM-COL-18",
+    "03.A.28. Sample documentation of actually use of laboratories equipment, and facilities of the Collage/School",
+    "03.A.29. Minutes of meetings of the Collage/School regarding the development/ upgrading the laboratories, equipment, and facilities,if any",
+    "03.A.30. Student Academic Excellence: College/School (Academic competition winners/Dean's Lister/ etc.)",
+    "03.A.31. Documentation of the Review of the Goal, and Objectives of the Collage/ School",
+    "03.A.32. Research/ Study on the awareness and acceptability of the stakeholders on the VMGO of the institution",
+    "03.A.33. List the evidence of linkages with other higher education institution made by the Collage/School for exchange of the instructional materials"
+  ],
   "SWMC": [],
   "NSTP": [],
   "IDRRM": [],
@@ -361,3 +395,50 @@ form.addEventListener("submit", async (e) => {
     submitBtn.textContent = "Submit";
   }
 });
+
+const themeToggleBtn = document.getElementById("themeToggleBtn");
+const themeMenu = document.getElementById("themeMenu");
+const themeSelect = document.getElementById("themeSelect");
+const savedTheme = localStorage.getItem("omsuFormTheme") || "default";
+
+document.documentElement.setAttribute("data-theme", savedTheme);
+if (themeSelect) {
+  themeSelect.value = savedTheme;
+}
+
+if (themeToggleBtn && themeMenu) {
+  themeToggleBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isHidden = themeMenu.hasAttribute("hidden");
+    if (isHidden) {
+      themeMenu.removeAttribute("hidden");
+      themeToggleBtn.setAttribute("aria-expanded", "true");
+    } else {
+      themeMenu.setAttribute("hidden", "");
+      themeToggleBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  themeMenu.addEventListener("click", (e) => {
+    e.stopPropagation();
+  });
+
+  document.addEventListener("click", () => {
+    if (!themeMenu.hasAttribute("hidden")) {
+      themeMenu.setAttribute("hidden", "");
+      themeToggleBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+if (themeSelect) {
+  themeSelect.addEventListener("change", (e) => {
+    const selectedTheme = e.target.value;
+    document.documentElement.setAttribute("data-theme", selectedTheme);
+    localStorage.setItem("omsuFormTheme", selectedTheme);
+    if (themeMenu && themeToggleBtn) {
+      themeMenu.setAttribute("hidden", "");
+      themeToggleBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+}

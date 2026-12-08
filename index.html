@@ -7,6 +7,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="theme-switcher">
+        <button type="button" id="themeToggleBtn" class="theme-menu-btn" aria-label="Theme menu" aria-expanded="false">&#9776;</button>
+        <div id="themeMenu" class="theme-menu-dropdown" hidden>
+            <label for="themeSelect">Theme:</label>
+                <select id="themeSelect" aria-label="Select Form Theme">
+                    <option value="default">OMSU Classic</option>
+                    <option value="dark">Dark Mode</option>
+                    <option value="green">Forest Green</option>
+                </select>
+        </div>
+    </div>
+
   <header class="site-header">
     <div class="logo-wrapper">
       <img src="Assets/omsulogo.png" alt="OMSU Logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">

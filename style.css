@@ -1,3 +1,51 @@
+:root {
+  --bg-color: #f1f5f9;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --heading-color: #0f172a;
+  --muted-text: #64748b;
+  --primary-color: #1e3a8a;
+  --primary-hover: #1d4ed8;
+  --border-color: #cbd5e1;
+  --input-border: #94a3b8;
+  --input-bg: #ffffff;
+  --header-bg: #ffffff;
+  --footer-bg: #ffffff;
+  --shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --text-color: #e2e8f0;
+  --heading-color: #f8fafc;
+  --muted-text: #94a3b8;
+  --primary-color: #10b981;
+  --primary-hover: #059669;
+  --border-color: #334155;
+  --input-border: #475569;
+  --input-bg: #0f172a;
+  --header-bg: #1e293b;
+  --footer-bg: #1e293b;
+  --shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="green"] {
+  --bg-color: #ecfdf5;
+  --card-bg: #ffffff;
+  --text-color: #064e3b;
+  --heading-color: #022c22;
+  --muted-text: #047857;
+  --primary-color: #047857;
+  --primary-hover: #065f46;
+  --border-color: #a7f3d0;
+  --input-border: #6ee7b7;
+  --input-bg: #f0fdf4;
+  --header-bg: #ffffff;
+  --footer-bg: #ffffff;
+  --shadow: 0 6px 18px rgba(4, 120, 87, 0.1);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,18 +54,87 @@
 
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: #f1f5f9;
-  color: #1e293b;
+  background-color: var(--bg-color);
+  color: var(--text-color);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.theme-switcher {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 1000;
+}
+
+.theme-menu-btn {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  line-height: 1;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.theme-menu-btn:hover {
+  border-color: var(--primary-color);
+}
+
+.theme-menu-dropdown {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  min-width: 170px;
+  padding: 10px 12px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.theme-menu-dropdown[hidden] {
+  display: none;
+}
+
+.theme-menu-dropdown label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted-text);
+}
+
+.theme-menu-dropdown select {
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  background-color: var(--input-bg);
+  color: var(--heading-color);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  cursor: pointer;
+  outline: none;
 }
 
 .site-header {
-  background-color: #ffffff;
-  border-bottom: 2px solid #cbd5e1;
+  background-color: var(--header-bg);
+  border-bottom: 2px solid var(--border-color);
   text-align: center;
   padding: 20px 16px;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .logo-wrapper {
@@ -38,29 +155,28 @@ body {
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  border: 2px solid #64748b;
+  border: 2px solid var(--muted-text);
   align-items: center;
   justify-content: center;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #475569;
-  background-color: #f8fafc;
+  color: var(--muted-text);
+  background-color: var(--bg-color);
 }
 
 .site-header h1 {
   font-size: 1.35rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--heading-color);
 }
 
 .site-header p {
   font-size: 1rem;
   font-weight: 500;
-  color: #475569;
+  color: var(--muted-text);
   margin-top: 2px;
 }
 
-/* MAIN CONTENT & FORM CARD */
 .main-content {
   flex: 1;
   display: flex;
@@ -70,13 +186,14 @@ body {
 }
 
 .form-card {
-  background-color: #ffffff;
+  background-color: var(--card-bg);
   width: 100%;
   max-width: 480px;
   padding: 28px 24px;
-  border: 1.5px solid #cbd5e1;
+  border: 1.5px solid var(--border-color);
   border-radius: 16px;
-  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  box-shadow: var(--shadow);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .form-group {
@@ -87,7 +204,7 @@ body {
   display: block;
   font-size: 0.92rem;
   font-weight: 600;
-  color: #1e293b;
+  color: var(--text-color);
   margin-bottom: 6px;
 }
 
@@ -97,30 +214,31 @@ body {
   padding: 10px 12px;
   font-size: 0.95rem;
   font-family: inherit;
-  color: #0f172a;
-  background-color: #ffffff;
-  border: 1.5px solid #94a3b8;
+  color: var(--heading-color);
+  background-color: var(--input-bg);
+  border: 1.5px solid var(--input-border);
   border-radius: 8px;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, background-color 0.25s ease, color 0.25s ease;
 }
 
 .form-group input[type="text"]:focus,
 .form-group select:focus {
   outline: none;
-  border-color: #1d4ed8;
+  border-color: var(--primary-hover);
 }
 
 .form-group input[type="file"] {
   width: 100%;
   font-size: 0.88rem;
   padding: 6px 0;
+  color: var(--text-color);
 }
 
 .file-status {
   display: block;
   margin-top: 4px;
   font-size: 0.8rem;
-  color: #64748b;
+  color: var(--muted-text);
 }
 
 .btn-wrapper {
@@ -134,7 +252,7 @@ button[type="submit"] {
   font-size: 1rem;
   font-weight: 600;
   color: #ffffff;
-  background-color: #1e3a8a;
+  background-color: var(--primary-color);
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -142,7 +260,7 @@ button[type="submit"] {
 }
 
 button[type="submit"]:hover {
-  background-color: #1d4ed8;
+  background-color: var(--primary-hover);
 }
 
 .feedback-message {
@@ -153,17 +271,18 @@ button[type="submit"]:hover {
 }
 
 .site-footer {
-  background-color: #ffffff;
-  border-top: 2px solid #cbd5e1;
+  background-color: var(--footer-bg);
+  border-top: 2px solid var(--border-color);
   text-align: center;
   padding: 16px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: #334155;
+  color: var(--text-color);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .site-footer p + p {
   margin-top: 2px;
   font-weight: 500;
-  color: #64748b;
+  color: var(--muted-text);
 }
