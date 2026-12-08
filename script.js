@@ -232,7 +232,7 @@ const DOCUMENTS_BY_UNIT = {
     "03.B.69. Documentation of the Review of the Goals, and Objectives of the School/Program",
     "03.B.70. Research/Study on the awareness and acceptability of the stakeholders on the VMGO of the institution"
   ],
-  "CDDI": [
+  "COLLEGE DEANS AND DIRECTORS FOR INSTRUCTION": [
     "03.A.1. (OMSU-FORM-IME-04)",
     "03.A.2. (OMSU-FORM-IME-04)",
     "03.A.3. (OMSU-FORM-IQA-14)",
@@ -267,21 +267,21 @@ const DOCUMENTS_BY_UNIT = {
     "03.A.32. Research/ Study on the awareness and acceptability of the stakeholders on the VMGO of the institution",
     "03.A.33. List the evidence of linkages with other higher education institution made by the Collage/School for exchange of the instructional materials"
   ],
-  "SWMC": [],
-  "NSTP": [],
-  "IDRRM": [],
-  "Library": [],
-  "Accounting": [],
-  "Budget": [],
-  "Cashier": [],
-  "ExtensionD": [],
-  "Marketing": [],
-  "Records": [],
-  "Registrar": [],
-  "ResearchD": [],
-  "SSO": [],
-  "HRMO": [],
-  "Supply": []
+  "SOLID WASTE MANAGEMENT COMMITTEE": [],
+  "NATIONAL SERVICE TRAINING PROGRAM OFFICE": [],
+  "INSTITUTIONAL DISASTER RISK REDUCTION AND MANAGEMENT OFFICE": [],
+  "UNIVERSITY/CAMPUS LIBRARIAN": [],
+  "ACCOUNTING OFFICE": [],
+  "BUDGET OFFICE": [],
+  "CASHIER'S OFFICE": [],
+  "EXTENSION DIRECTOR": [],
+  "MARKETING OFFICE": [],
+  "RECORDS OFFICE": [],
+  "REGISTRAR'S OFFICE": [],
+  "RESEARCH DIRECTOR": [],
+  "SECURITY SERVICE OFFICE": [],
+  "HUMAN RESOURCE MANAGEMENT OFFICE": [],
+  "SUPPLY OFFICER": []
 };
 
 unitSelect.addEventListener("change", () => {
